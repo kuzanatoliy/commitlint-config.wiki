@@ -1,6 +1,6 @@
-[CC-1: Init project](https://github.com/kuzanatoliy/commitlint-config/issues/1)
+[CC-1: init project](https://github.com/kuzanatoliy/commitlint-config/issues/1)
 
-[CC-2: Quality gates](https://github.com/kuzanatoliy/commitlint-config/issues/2)
+[CC-2: quality gates](https://github.com/kuzanatoliy/commitlint-config/issues/2)
 
 [CC-3: commitlint configuration](https://github.com/kuzanatoliy/commitlint-config/issues/3)
 
