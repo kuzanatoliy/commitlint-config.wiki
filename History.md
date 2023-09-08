@@ -1,11 +1,11 @@
-[CC-1: init project](https://github.com/kuzanatoliy/commitlint-config/issues/1)
+[CC-1: init project](https://github.com/kuzanatoliy/commitlint-config/issues/1) - Done
 
-[CC-2: quality gates](https://github.com/kuzanatoliy/commitlint-config/issues/2)
+[CC-2: quality gates](https://github.com/kuzanatoliy/commitlint-config/issues/2) - Done
 
-[CC-3: commitlint configuration](https://github.com/kuzanatoliy/commitlint-config/issues/3)
+[CC-3: commitlint configuration](https://github.com/kuzanatoliy/commitlint-config/issues/3) - Done
 
-[CC-4: create postinstall script and sample config](https://github.com/kuzanatoliy/commitlint-config/issues/4)
+[CC-4: create postinstall script and sample config](https://github.com/kuzanatoliy/commitlint-config/issues/4) - Done
 
-[CC-5: CI/CD](https://github.com/kuzanatoliy/commitlint-config/issues/5)
+[CC-5: CI/CD](https://github.com/kuzanatoliy/commitlint-config/issues/5) - Done
 
-[CC-6: add documentation](https://github.com/kuzanatoliy/commitlint-config/issues/6)
+[CC-6: add documentation](https://github.com/kuzanatoliy/commitlint-config/issues/6) - Done
