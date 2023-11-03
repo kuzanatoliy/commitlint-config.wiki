@@ -10,4 +10,4 @@
 
 [CC-6: add documentation](https://github.com/kuzanatoliy/commitlint-config/issues/6) - Done
 
-[CC-7: cjs extention](https://github.com/kuzanatoliy/commitlint-config/issues/7)
+[CC-7: cjs extention](https://github.com/kuzanatoliy/commitlint-config/issues/7) - Done
