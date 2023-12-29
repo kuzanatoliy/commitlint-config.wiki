@@ -12,4 +12,6 @@
 
 [CC-7: cjs extention](https://github.com/kuzanatoliy/commitlint-config/issues/7) - Done
 
-[CC-8: add branch cleaning pipeline](https://github.com/kuzanatoliy/commitlint-config/issues/9)
+[CC-8: add branch cleaning pipeline](https://github.com/kuzanatoliy/commitlint-config/issues/9) - Done
+
+[CC-9: update dependencies (2024)](https://github.com/kuzanatoliy/commitlint-config/issues/10) - Done
