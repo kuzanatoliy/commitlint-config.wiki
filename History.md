@@ -15,3 +15,8 @@
 [CC-8: add branch cleaning pipeline](https://github.com/kuzanatoliy/commitlint-config/issues/9) - Done
 
 [CC-9: update dependencies (2024)](https://github.com/kuzanatoliy/commitlint-config/issues/10) - Done
+
+[CC-10: investigate updates and update dependencies](https://github.com/kuzanatoliy/commitlint-config/issues/12)
+
+[CC-11: use permissions in pipelines](https://github.com/kuzanatoliy/commitlint-config/issues/13)
+
