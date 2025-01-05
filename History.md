@@ -20,3 +20,4 @@
 
 [CC-11: use permissions in pipelines](https://github.com/kuzanatoliy/commitlint-config/issues/13)
 
+[CC-12: migrate project to NodeJS 22.x](https://github.com/kuzanatoliy/commitlint-config/issues/14)
