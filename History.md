@@ -16,8 +16,8 @@
 
 [CC-9: update dependencies (2024)](https://github.com/kuzanatoliy/commitlint-config/issues/10) - Done
 
-[CC-10: investigate updates and update dependencies](https://github.com/kuzanatoliy/commitlint-config/issues/12)
+[CC-10: investigate updates and update dependencies](https://github.com/kuzanatoliy/commitlint-config/issues/12) - Done
 
-[CC-11: use permissions in pipelines](https://github.com/kuzanatoliy/commitlint-config/issues/13)
+[CC-11: use permissions in pipelines](https://github.com/kuzanatoliy/commitlint-config/issues/13) - Done
 
-[CC-12: migrate project to NodeJS 22.x](https://github.com/kuzanatoliy/commitlint-config/issues/14)
+[CC-12: migrate project to NodeJS 22.x](https://github.com/kuzanatoliy/commitlint-config/issues/14) - Done
