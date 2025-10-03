@@ -23,3 +23,5 @@
 [CC-12: migrate project to NodeJS 22.x](https://github.com/kuzanatoliy/commitlint-config/issues/14) - Done
 
 [CC-13: stabilize cleaning pipeline](https://github.com/kuzanatoliy/commitlint-config/issues/16)
+
+[CC-14: 2026 year infrastructure update](https://github.com/kuzanatoliy/commitlint-config/issues/17)
